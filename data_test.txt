@@ -1,0 +1,13 @@
+# Test if ADB works with full path
+"C:\Users\James Muchiri\AppData\Local\Android\Sdk\platform-tools\adb.exe" devices
+
+# Send test M-Pesa SMS messages
+"C:\Users\James Muchiri\AppData\Local\Android\Sdk\platform-tools\adb.exe" emu sms send MPESA "[M-PESA Confirmed] You have received Ksh5,000.00 from JOHN DOE 254712345678 on 23/9/25 at 2:30 PM. New M-PESA balance is Ksh25,000.00"
+
+"C:\Users\James Muchiri\AppData\Local\Android\Sdk\platform-tools\adb.exe" emu sms send MPESA "[M-PESA Confirmed] Ksh650.00 paid to JUMIA KENYA on 23/9/25 at 2:30 PM. New M-PESA balance is Ksh22,850.00"
+
+"C:\Users\James Muchiri\AppData\Local\Android\Sdk\platform-tools\adb.exe" emu sms send MPESA "[M-PESA Confirmed] Ksh2,000.00 withdrawn from ABC AGENT on 23/9/25 at 5:30 PM. New M-PESA balance is Ksh20,850.00"
+
+"C:\Users\James Muchiri\AppData\Local\Android\Sdk\platform-tools\adb.exe" emu sms send MPESA "[M-PESA Confirmed] You have received Ksh75,000.00 from COMPANY PAYROLL 254700000000 on 23/9/25 at 9:00 AM. New M-PESA balance is Ksh95,850.00"
+
+"C:\Users\James Muchiri\AppData\Local\Android\Sdk\platform-tools\adb.exe" emu sms send MPESA "[M-PESA Confirmed] Ksh800.00 paid to UBER KENYA on 23/9/25 at 7:45 PM. New M-PESA balance is Ksh20,050.00"
